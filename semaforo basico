@@ -1,0 +1,49 @@
+// Pines de los LEDs
+int verde = 13;
+int amarillo = 12;
+int rojo = 11;
+
+void setup() {
+  // Configurar pines como salida
+  pinMode(verde, OUTPUT);
+  pinMode(amarillo, OUTPUT);
+  pinMode(rojo, OUTPUT);
+}
+
+void loop() {
+  // MODO 1: Solo verde (3 segundos)
+  digitalWrite(verde, HIGH);
+  digitalWrite(amarillo, LOW);
+  digitalWrite(rojo, LOW);
+  delay(5000);
+  
+  // MODO 2: Todo apagado (3 segundos)
+  digitalWrite(verde, LOW);
+  digitalWrite(amarillo, LOW);
+  digitalWrite(rojo, LOW);
+  delay(3000);
+  
+  // MODO 3: Solo amarillo fijo (3 segundos)
+  digitalWrite(verde, LOW);
+  digitalWrite(amarillo, HIGH);
+  digitalWrite(rojo, LOW);
+  delay(5000);
+  
+  // MODO 4: Todo apagado (3 segundos)
+  digitalWrite(verde, LOW);
+  digitalWrite(amarillo, LOW);
+  digitalWrite(rojo, LOW);
+  delay(3000);
+  
+  // Rojo 3 segundos
+  digitalWrite(verde, LOW);
+  digitalWrite(amarillo, LOW);
+  digitalWrite(rojo, HIGH);
+  delay(5000);
+  
+  // MODO 4: Todo apagado (3 segundos)
+  digitalWrite(verde, LOW);
+  digitalWrite(amarillo, LOW);
+  digitalWrite(rojo, LOW);
+  delay(3000);
+}
